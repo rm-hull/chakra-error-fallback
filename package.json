@@ -57,7 +57,7 @@
     "@changesets/cli": "^3.2.0",
     "@emotion/react": "^11.14.0",
     "@eslint/js": "^10.0.1",
-    "@shikijs/themes": "^4.8.2",
+    "@shikijs/themes": "^4.8.3",
     "@storybook/addon-themes": "^11.1.0",
     "@storybook/builder-vite": "^11.1.0",
     "@storybook/react-vite": "^11.1.0",
